@@ -6,6 +6,10 @@ WarBronco is a Raspberry Pi-based mobile wireless research and wardriving platfo
 
 A project by [Allow Some Deny All](https://allowsomedenyall.com).
 
+## System Architecture
+
+![WarBronco wardriving setup and planned antenna upgrades](./HZDLZMlWoAAtSId.jpg)
+
 ## Hardware baseline
 
 - Raspberry Pi 4B running Debian Trixie (64-bit)
