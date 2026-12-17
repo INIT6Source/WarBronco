@@ -17,6 +17,10 @@ A project by [Allow Some Deny All](https://allowsomedenyall.com).
 - u-blox VK-172 USB GPS receiver with GPSD
 - Vehicle-powered operation
 
+### AccelTex rear pillar mount
+
+The proposed shelf holds an AccelTex antenna level below the pillar bolt, with the four coax leads routed down the back of the pillar. The [technical side profile and mounting notes](./docs/antenna-mount.md) cover the bracket, fasteners, vibration pad and checks for rear glass clearance.
+
 ## Configuration
 
 - GPSD on localhost, port 2947
@@ -62,7 +66,7 @@ If Kismet was already running, restart it to apply the new configuration.
 
 ## Scope and privacy
 
-This repository is intentionally limited to essential configuration files. Captured wireless data, GPS tracks, credentials, and private network information are not intended for publication. Use the platform for lawful passive wireless research and comply with applicable local laws.
+This repository covers the configuration baseline and selected hardware designs. Captured wireless data, GPS tracks, credentials, and private network information are not intended for publication. Use the platform for lawful passive wireless research and comply with applicable local laws.
 
 The configuration is based on the WarBronco build; compatibility with other hardware and Kismet versions has not been independently tested.
 

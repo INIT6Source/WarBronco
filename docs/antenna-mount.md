@@ -1,0 +1,47 @@
+# AccelTex rear pillar mount
+
+The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear speaker in a 2024 two-door Ford Bronco Wildtrak. The shelf sits **below the bolt and projects toward the rear glass**. The pod sits level with its stem pointing down. Four coax leads curve back to clips on the hatch-facing side of the pillar.
+
+**Prototype status** — The drawing shows the passenger side. The mounting face, attachment strength and clearance with the glass closed still need to be checked on the vehicle.
+
+[![Passenger-side profile with the hatch on the left, a level shelf below the bolt, a 113° inside angle and four leads returning to the pillar](./WarBronco-Side-Profile.png)](./WarBronco-Side-Profile.png)
+
+## Bracket and hardware
+
+| Part | Proposed specification |
+| --- | --- |
+| Bracket | 3 mm 5052-H32 aluminum, 6 mm inside bend radius, matte black powder coat |
+| Upper bolt | Proposed M10 × 1.5 zinc-plated steel hex bolt. Confirm thread, grade, length, engagement and torque before use. |
+| Bracket hole | 11 mm clearance hole in the bracket only |
+| Flat washer | Steel, 22 mm outside diameter × 2 mm thick, sized to clear the bolt |
+| Lower pad | EPDM rubber, 23 × 33 mm with a trial thickness of 5 mm |
+| Retaining strap | 15 mm webbing through two 6 × 22 mm slots in the lower part of the mounting tab |
+| Threadlocker | [Loctite 243](https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-243/BP000000316211.html), blue, medium strength. Use only if the specified fastening procedure allows it. |
+
+**From the bolt head toward the pillar** — Hex head → flat steel washer → aluminum bracket → raised mounting face around the hole.
+
+The washer spreads the load over the aluminum. Keep rubber out of the upper joint because [soft materials can creep and reduce clamping force](https://ncsx.pppl.gov/NCSX_Engineering/Design_Criteria/BoltedJoint/NCSX-CRIT-BOLT-00-Signed.pdf#page=10). Threadlocker helps keep vibration from loosening the bolt.
+
+The EPDM pad goes between the lower tab and the painted pillar, directly behind the strap. It cushions contact and reduces rattling. With the upper tab seated, measure the gap at the strap and choose a pad thickness that allows light compression without bending the tab.
+
+## Bend and clearance
+
+The model assumes the mounting face leans **23° toward the front seats** from vertical. The estimate comes from [a two-door owner's proposed shelf geometry, post 3](https://www.bronco6g.com/forum/threads/2-door-diy-attic-tray-help.97623/). Measure the flat face around the hole in the direction the shelf projects. The sideways lean visible from the hatch is a separate angle.
+
+| Model dimension | Value |
+| --- | --- |
+| Finished inside angle between the upper tab and shelf | 90° + 23° = **113°** |
+| Bend from flat sheet | 180° − 113° = **67°** |
+| Vertical drop from the bolt center to the top of the shelf | 95 mm |
+| Horizontal reach from the back of the bend to the stem center | 105 mm |
+| Assumed pod size | 120 mm diameter × 70 mm high |
+| Horizontal distance from the bolt center at the mounting face to the rear edge of the pod | About 204 mm (8 in) |
+
+The 204 mm dimension describes how far the pod projects toward the glass. The space remaining between the pod and the closed glass depends on the vehicle.
+
+## Checks before fabrication
+
+1. Park on level ground. Measure the mounting face on each side and use a cardboard mockup to check that the shelf is level in both directions.
+2. Check the actual pod diameter, height, threaded stem and retaining nut. The model uses a 25.4 mm stem opening. Verify the connectors can pass through it and leave room for a gentle cable bend.
+3. Check the speaker, hardtop, strut, glass and tailgate throughout their travel. Keep the bracket, strap and cables clear of seat belts and the [curtain airbag deployment path](https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G2156755&Uid=G2141973&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G2127710&userMarket=USA&vFilteringEnabled=False&variantid=9666). Remove the mockup before driving.
+4. Treat the [M10 × 1.5 suggestion from Bronco6G](https://www.bronco6g.com/forum/threads/2-door-rear-roll-bar-holes.52617/) as unverified. Before modifying the pillar, have Ford or a qualified vehicle upfitter confirm that the attachment point can support the load and specify the fastening method. The 11 mm hole in the drawing applies only to the bracket.
