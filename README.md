@@ -21,6 +21,10 @@ A project by [Allow Some Deny All](https://allowsomedenyall.com).
 
 The proposed shelf holds an AccelTex antenna level below the pillar bolt, with the four coax leads routed down the back of the pillar. The [technical side profile and mounting notes](./docs/antenna-mount.md) cover the bracket, fasteners, vibration pad and checks for rear glass clearance.
 
+### Removable wardriving enclosure — V3 (proposed)
+
+The [V3 enclosure design](./docs/removable-enclosure-v3.md) documents a removable, battery-powered Raspberry Pi 4B system with four MediaTek radios, eight RP-SMA connections, passive cooling and externally charged battery. The proposed StarTech hub and RoyPow battery configuration has an estimated additional cost of $264 and remains provisional. Do not purchase additional hardware until power compatibility is validated. The existing hardware baseline above is unchanged.
+
 ## Configuration
 
 - GPSD on localhost, port 2947
