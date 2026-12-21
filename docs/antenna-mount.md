@@ -6,6 +6,12 @@ The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear spea
 
 [![Passenger-side profile with the hatch on the left, a level shelf below the bolt, a 113° inside angle and four leads returning to the pillar](./WarBronco-Side-Profile.png)](./WarBronco-Side-Profile.png)
 
+## Current installation — December 21, 2026
+
+The coax cables pass between the rear speaker and its mounting bracket. The antenna is currently wedged into the cavity behind the speaker. Velcro (hook-and-loop fastening) will be added to secure the antenna in place.
+
+This is a temporary arrangement, separate from the proposed aluminum bracket design below. Before driving, verify secure retention, cable clearance and bend radius, and ensure the installation does not interfere with the curtain airbag deployment path or other vehicle safety systems.
+
 ## Bracket and hardware
 
 | Part | Proposed specification |
