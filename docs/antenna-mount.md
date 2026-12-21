@@ -8,7 +8,7 @@ The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear spea
 
 ## Current installation — December 21, 2026
 
-The coax cables pass between the rear speaker and its mounting bracket. The antenna is currently wedged into the cavity behind the speaker. Velcro (hook-and-loop fastening) will be added to secure the antenna in place.
+The coax cables pass between the rear speaker and its mounting bracket. The antenna is currently wedged into the cavity behind the speaker. Velcro (hook-and-loop fastening) will be added to secure the antenna in place. Protective wire loom tubing will be installed around the coaxial cable bundle to reduce abrasion against the speaker mount, pillar and surrounding trim. Maintain the coaxial cables' minimum bend radius and avoid pinching the bundle.
 
 This is a temporary arrangement, separate from the proposed aluminum bracket design below. Before driving, verify secure retention, cable clearance and bend radius, and ensure the installation does not interfere with the curtain airbag deployment path or other vehicle safety systems.
 
