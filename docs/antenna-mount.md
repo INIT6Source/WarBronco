@@ -2,7 +2,7 @@
 
 The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear speaker in a 2024 two-door Ford Bronco Wildtrak. The shelf sits **below the bolt and projects toward the rear glass**. The pod sits level with its stem pointing down. Four coax leads curve back to clips on the hatch-facing side of the pillar.
 
-**Prototype status** — The drawing shows the passenger side. The mounting face, attachment strength and clearance with the glass closed still need to be checked on the vehicle.
+**Design status — shelved:** On-vehicle inspection found that the pillar is too twisted and too small to use the proposed mounting point. The aluminum bracket concept and dimensions below are retained for historical reference, not as an active fabrication plan.
 
 [![Passenger-side profile with the hatch on the left, a level shelf below the bolt, a 113° inside angle and four leads returning to the pillar](./WarBronco-Side-Profile.png)](./WarBronco-Side-Profile.png)
 
@@ -10,7 +10,7 @@ The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear spea
 
 The coax cables pass between the rear speaker and its mounting bracket. The antenna is currently wedged into the cavity behind the speaker. Velcro (hook-and-loop fastening) will be added to secure the antenna in place. Protective wire loom tubing will be installed around the coaxial cable bundle to reduce abrasion against the speaker mount, pillar and surrounding trim. Maintain the coaxial cables' minimum bend radius and avoid pinching the bundle.
 
-This is a temporary arrangement, separate from the proposed aluminum bracket design below. Before driving, verify secure retention, cable clearance and bend radius, and ensure the installation does not interfere with the curtain airbag deployment path or other vehicle safety systems.
+This is the current mounting approach, replacing the shelved aluminum bracket concept below. Before driving, verify secure retention, cable clearance and bend radius, and ensure the installation does not interfere with the curtain airbag deployment path or other vehicle safety systems.
 
 ## Bracket and hardware
 
