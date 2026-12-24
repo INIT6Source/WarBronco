@@ -32,11 +32,20 @@ The power controller, synchronization service and upload destination are not yet
 ## Hardware documentation
 
 - [Removable enclosure V3](./docs/removable-enclosure-v3.md) — proposed components, power architecture, operating workflow and validation checklist.
-- [Antenna mounting notes](./docs/antenna-mount.md) — temporary speaker-cavity placement and mounting constraints.
+- [Antenna mounting notes](./docs/antenna-mount.md) — speaker-cavity placement, temporary cam buckle suspension and mounting constraints.
 - [Nylon X-harness design](./docs/antenna-harness.md) — proposed level suspension beneath the rear roll cage.
 - [Printable harness diagram](./docs/WarBronco-X-Harness-Nylon-Webbing.pdf).
 
 The V3 hardware and harness remain provisional. Validate fit, retention, power compatibility and thermal performance before purchasing or installing additional components.
+
+## Next steps — prototype validation
+
+1. Assemble the [temporary electronics test platform](./docs/removable-enclosure-v3.md#temporary-electronics-test-platform) and validate four-radio operation, GPS, power and cooling.
+2. Test [temporary cam buckle suspension](./docs/antenna-mount.md#temporary-strap-suspension--december-23-2026) while parked, without sewing the permanent harness.
+3. Measure clearances and strap lengths with both pods level before fabricating the X-harness.
+4. Validate the ignition-controlled backup power system before final enclosure assembly.
+
+The temporary setups are not validated roadworthy installations. Ratchet clearance, harness retention and automatic power failover remain unverified.
 
 ## Kismet configuration
 
