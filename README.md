@@ -17,9 +17,11 @@ A project by [Allow Some Deny All](https://allowsomedenyall.com).
 - u-blox VK-172 USB GPS receiver with GPSD
 - Vehicle-powered operation
 
-### AccelTex rear pillar mount
+### AccelTex antenna mounts
 
-The proposed shelf holds an AccelTex antenna level below the pillar bolt, with the four coax leads routed down the back of the pillar. The [technical side profile and mounting notes](./docs/antenna-mount.md) cover the bracket, fasteners, vibration pad and checks for rear glass clearance.
+The proposed [X-harness](./docs/antenna-harness.md) uses crossed nylon straps to hold each antenna pod level beneath the rear roll cage. The [printable diagram](./docs/WarBronco-X-Harness-Nylon-Webbing.pdf) shows how the straps attach to the ring under each pod. Fit and retention still need testing.
+
+The [mounting notes](./docs/antenna-mount.md) document the temporary placement behind the rear speaker and why the original bracket did not fit the rear pillar.
 
 ### Removable wardriving enclosure — V3 (proposed)
 

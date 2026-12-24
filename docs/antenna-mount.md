@@ -4,6 +4,8 @@ The mount puts an AccelTex `ATS-00-245-46-4RPSP-96` antenna behind the rear spea
 
 **Design status — shelved:** On-vehicle inspection found that the pillar is too twisted and too small to use the proposed mounting point. The aluminum bracket concept and dimensions below are retained for historical reference, not as an active fabrication plan.
 
+See the [roll-cage X-harness concept](./antenna-harness.md) for a proposed way to hang each pod independently of the pillar.
+
 [![Passenger-side profile with the hatch on the left, a level shelf below the bolt, a 113° inside angle and four leads returning to the pillar](./WarBronco-Side-Profile.png)](./WarBronco-Side-Profile.png)
 
 ## Current installation — December 21, 2026
