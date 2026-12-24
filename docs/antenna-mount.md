@@ -14,6 +14,20 @@ The coax cables pass between the rear speaker and its mounting bracket. The ante
 
 This is the current mounting approach, replacing the shelved aluminum bracket concept below. Before driving, verify secure retention, cable clearance and bend radius, and ensure the installation does not interfere with the curtain airbag deployment path or other vehicle safety systems.
 
+## Temporary strap suspension — December 23, 2026
+
+Before sewing the permanent harness, test both pods while parked using four 1-inch endless cam buckle straps (two per pod, approximately 3–4 ft each). Each continuous strap loops around a suitable roll-cage location and beneath the pod to form an adjustable sling. Space the two slings apart and use thin neoprene padding to reduce slipping. Position the buckles alongside the roll cage rather than underneath the pods; only the webbing needs to pass underneath.
+
+- Prefer cam buckles over ratchets: ratchet handles require additional operating clearance and can overtighten the housing.
+- Low-profile hook-and-loop cinch straps are another option for stationary mockups only.
+- Adjust each sling with the vehicle parked on level ground; use a phone inclinometer to level the pods in both axes.
+- Support coax separately with hook-and-loop wraps, protective loom and gentle service loops. Do not load the connectors.
+- Use independent rated safety tethers attached to suitable points; keep all hardware clear of airbags, seat belts and roof hardware.
+- Compare the existing wedged position with horizontal suspension at different heights, keeping radio settings and test conditions consistent.
+- Measure actual clearance, pod geometry and strap lengths before sewing the permanent harness. Ratchet clearance has not been verified.
+
+This is a stationary fit and reception prototype, not a roadworthy restraint. Remove it before driving unless a qualified vehicle upfitter has validated the attachment points and retention system against sliding, swinging and detachment.
+
 ## Bracket and hardware
 
 | Part | Proposed specification |
