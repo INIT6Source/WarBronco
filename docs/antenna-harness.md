@@ -6,6 +6,12 @@
 
 [Printable diagram (PDF)](./WarBronco-X-Harness-Nylon-Webbing.pdf) · [Color-coded strap paths (PNG)](./WarBronco-X-Harness-Metal-Ring.png)
 
+## Prototype before sewing
+
+The next step is a stationary fit and reception test using two endless cam buckle straps per pod, without sewing or installing the metal ring. See the [temporary strap suspension instructions](./antenna-mount.md#temporary-strap-suspension--december-23-2026). Place buckles alongside the roll cage to avoid consuming clearance beneath the pods. Measure the required strap lengths and clearances with the pods level before fabricating the X-harness. Ratchet handle clearance remains unverified; cam buckles are preferred for the mock-up.
+
+The X-harness below remains a proposed permanent design, not a validated vehicle restraint.
+
 ## How the harness supports one pod
 
 - **Four straps** of 1-inch black nylon webbing loop over the rear roll cage and cross around the pod to form an X.
