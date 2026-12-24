@@ -16,6 +16,10 @@ WarBronco is a mobile wireless research platform built into a Ford Bronco Wildtr
 | Power | Vehicle power | Ignition-controlled power with battery backup |
 | Enclosure | Existing setup | Removable ABS enclosure, passive cooling, eight RP-SMA connections |
 
+## Exploratory hardware upgrades
+
+A proposed [AsiaRF hardware evaluation](./docs/asiarf-evaluation.md) will assess newer MediaTek radios as a potential upgrade from MT7612U, including 6 GHz where supported. The Bronco's 400 W inverter and grounded 120 V AC outlet also allow consideration of mini PCs with expanded hardware interfaces. Neither the radio upgrade nor a host replacement is finalized; the existing V3 baseline remains unchanged.
+
 ## Planned automated operation
 
 1. Bronco ignition supplies power and the Pi boots automatically.
@@ -31,6 +35,7 @@ The power controller, synchronization service and upload destination are not yet
 
 ## Hardware documentation
 
+- [AsiaRF evaluation plan](./docs/asiarf-evaluation.md) — candidate hardware, test methodology, deliverables and timeline.
 - [Removable enclosure V3](./docs/removable-enclosure-v3.md) — proposed components, power architecture, operating workflow and validation checklist.
 - [Antenna mounting notes](./docs/antenna-mount.md) — speaker-cavity placement, temporary cam buckle suspension and mounting constraints.
 - [Nylon X-harness design](./docs/antenna-harness.md) — proposed level suspension beneath the rear roll cage.
