@@ -11,11 +11,16 @@
 - Four antenna connections per side.
 - Rear USB connection for the GPS receiver.
 - Passive ventilation and Raspberry Pi heatsink.
-- Removable battery charged externally.
+- Ignition-switched Bronco power for normal operation and automatic startup.
+- Removable, externally charged battery for uninterrupted graceful shutdown.
 - No cooling fan, external charging port or permanent vehicle power wiring.
 - No custom circuitry or soldering.
 
 ## Proposed power configuration
+
+Normal operation uses the Bronco's switched 12V outlet. A UPS/power controller must detect vehicle power loss, switch seamlessly to backup power, signal the Pi to shut down, and disconnect backup output after shutdown. It must restore power automatically when ignition returns. Both the Pi and powered hub should remain powered until Kismet has stopped. No permanent vehicle wiring is planned.
+
+
 
 **Powered USB hub:** StarTech 5G4AIBS-USB-HUB-NA
 
@@ -33,9 +38,22 @@
 - Estimated cost: $111.
 - Removable for external charging.
 
-The proposed configuration powers the Raspberry Pi directly through USB-C and the powered USB hub through a conventional DC cable, eliminating the need for a separate voltage converter, subject to verification.
+The battery outputs are candidates for backup power only. A compatible power controller and regulated vehicle supplies have not yet been selected; the battery alone does not establish seamless failover or ignition sensing.
+
+## Operating workflow
+
+1. Ignition on: boot the Pi and start GPSD and Kismet automatically.
+2. Collect wireless observations and GPS data locally using the four external radios.
+3. When trusted home Wi-Fi is connected through the Pi's onboard radio, synchronize pending collection data. Keep credentials private and retain failed or interrupted uploads for retry. No GPS geofencing is required.
+4. Ignition off: switch to battery, stop synchronization safely, stop Kismet gracefully, preserve configuration, logs and pending uploads, flush filesystem writes, and shut down Linux.
+5. Disconnect backup power after shutdown; restore power on the next ignition cycle. Shutdown never depends on network access or successful upload.
+
+This is a proposed workflow, not an implemented or tested automation. Upload destination and controller hardware remain to be finalized.
 
 ## Outstanding verification
+
+- [ ] Validate ignition sensing, automotive voltage protection, uninterrupted failover, shutdown signaling, output cutoff and automatic restart.
+- [ ] Test trusted Wi-Fi synchronization, interrupted uploads and persistent queue recovery.
 
 - [ ] Confirm simultaneous 5V/3A USB-C and regulated 12V/3A DC battery output.
 - [ ] Confirm DC cable compatibility and connector polarity.
@@ -71,4 +89,4 @@ The proposed configuration powers the Raspberry Pi directly through USB-C and th
 | USB-C power cable | $5 |
 | **Estimated total** | **$264** |
 
-Estimates exclude existing electronics, antenna pods and vehicle mounting hardware. No additional hardware should be purchased until the power configuration is validated.
+Estimates exclude existing electronics, antenna pods, vehicle mounting hardware, regulated vehicle supplies and the additional UPS/power controller. The $264 subtotal is not a complete revised power-system estimate. No additional hardware should be purchased until the power configuration is validated.
