@@ -7,6 +7,8 @@ As part of WarBronco, I wanted a compact, self-contained wardriving device that 
 ## Hardware
 
 - Segfault Mini ESP32 Wardriver
+- MicroSD card
+- Hot glue
 - Two U.FL laptop Wi-Fi antennas
 - Two miniature transparent plastic storage containers
 - Repurposed portable USB battery pack
