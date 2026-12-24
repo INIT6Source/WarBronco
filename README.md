@@ -2,65 +2,76 @@
 
 **Live fast. Always be wardriving.**
 
-WarBronco is a Raspberry Pi-based mobile wireless research and wardriving platform built into a Ford Bronco Wildtrak. This repository documents the essential Kismet configuration used for passive wireless discovery, GPS integration, WiGLE logging, and automated operation.
-
-A project by [Allow Some Deny All](https://allowsomedenyall.com).
-
-## System Architecture
+WarBronco is a mobile wireless research platform built into a Ford Bronco Wildtrak using a Raspberry Pi, Kismet and GPSD. It is a project by [Allow Some Deny All](https://allowsomedenyall.com).
 
 ![WarBronco wardriving setup and planned antenna upgrades](./HZDLZMlWoAAtSId.jpg)
 
-## Hardware baseline
+## Hardware
 
-- Raspberry Pi 4B running Debian Trixie (64-bit)
-- Two MediaTek MT7612U wireless adapters using Linux kernel drivers
-- u-blox VK-172 USB GPS receiver with GPSD
-- Vehicle-powered operation
+| Component | Current baseline | Planned V3 |
+| --- | --- | --- |
+| Computer | Raspberry Pi 4B, Debian Trixie (64-bit) | Same |
+| Wi-Fi radios | Two MediaTek MT7612U adapters | Four MT7612U adapters |
+| GPS | u-blox VK-172 USB receiver | Same |
+| Power | Vehicle power | Ignition-controlled power with battery backup |
+| Enclosure | Existing setup | Removable ABS enclosure, passive cooling, eight RP-SMA connections |
 
-### AccelTex antenna mounts
+## Planned automated operation
 
-The proposed [X-harness](./docs/antenna-harness.md) uses crossed nylon straps to hold each antenna pod level beneath the rear roll cage. The [printable diagram](./docs/WarBronco-X-Harness-Nylon-Webbing.pdf) shows how the straps attach to the ring under each pod. Fit and retention still need testing.
+1. Bronco ignition supplies power and the Pi boots automatically.
+2. GPSD and Kismet start collecting wireless observations locally.
+3. Pending data synchronizes when the Pi's onboard Wi-Fi connects to the trusted home network.
+4. When vehicle power is lost, a portable battery takes over without interruption.
+5. Kismet stops gracefully; configuration, logs and pending uploads are preserved, filesystem writes are flushed, and Linux shuts down.
+6. The power controller disconnects backup output after shutdown and restores power on the next ignition cycle.
 
-The [mounting notes](./docs/antenna-mount.md) document the temporary placement behind the rear speaker and why the original bracket did not fit the rear pillar.
+Uploads are never required for shutdown. Failed or interrupted uploads remain queued locally. GPS is used for wireless discovery location data, not geofencing. The external radios remain dedicated to wardriving.
 
-### Removable wardriving enclosure — V3 (proposed)
+The power controller, synchronization service and upload destination are not yet finalized or validated.
 
-The [V3 enclosure design](./docs/removable-enclosure-v3.md) documents a removable, battery-powered Raspberry Pi 4B system with four MediaTek radios, eight RP-SMA connections, passive cooling and externally charged battery. The proposed StarTech hub and RoyPow battery configuration has an estimated additional cost of $264 and remains provisional. Do not purchase additional hardware until power compatibility is validated. The existing hardware baseline above is unchanged.
+## Hardware documentation
 
-## Configuration
+- [Removable enclosure V3](./docs/removable-enclosure-v3.md) — proposed components, power architecture, operating workflow and validation checklist.
+- [Antenna mounting notes](./docs/antenna-mount.md) — temporary speaker-cavity placement and mounting constraints.
+- [Nylon X-harness design](./docs/antenna-harness.md) — proposed level suspension beneath the rear roll cage.
+- [Printable harness diagram](./docs/WarBronco-X-Harness-Nylon-Webbing.pdf).
 
-- GPSD on localhost, port 2947
-- WiGLE CSV-only logging in wardriving mode
-- Access point-only Wi-Fi tracking
-- Channel hopping at five hops per second, split across radios and randomized
-- HT/VHT channel options disabled
-- Automatic recovery of failed data sources
-- Reduced packet and device metadata retention
-- Kismet launched through systemd under a non-root account
+The V3 hardware and harness remain provisional. Validate fit, retention, power compatibility and thermal performance before purchasing or installing additional components.
 
-## Configuration files
+## Kismet configuration
 
-The following files are planned for publication; this README describes the supplied configuration baseline, not a complete installation package yet.
+- GPSD on localhost, port 2947.
+- WiGLE CSV-only logging in wardriving mode.
+- Access point-only Wi-Fi tracking.
+- Randomized channel hopping at five hops per second, split across radios.
+- HT/VHT channel options disabled.
+- Automatic recovery of failed data sources.
+- Reduced packet and device metadata retention.
+- Systemd startup under a non-root account.
+
+### Planned configuration files
+
+This repository documents the configuration baseline; it is not yet a complete installation package.
 
 | File | Destination / purpose |
 | --- | --- |
-| `kismet_site.conf` | `/etc/kismet/kismet_site.conf` — local radios, GPS, hopping and log prefix |
+| `kismet_site.conf` | `/etc/kismet/kismet_site.conf` — radios, GPS, hopping and log prefix |
 | `kismet_wardrive.conf` | `/etc/kismet/kismet_wardrive.conf` — survey mode and logging |
-| `systemd/kismet.service.d/override.conf` | `/etc/systemd/system/kismet.service.d/override.conf` — service user and wardriving startup |
+| `systemd/kismet.service.d/override.conf` | `/etc/systemd/system/kismet.service.d/override.conf` — service user and startup |
 
-Optional boot-time log archival is not required for wardriving. The existing archival script targets a different directory from the current Kismet log prefix and should be reconciled before deployment.
+Optional boot-time log archival is not required. Reconcile the existing archival script's directory with the Kismet log prefix before deployment.
 
-## Usage
+### Usage
 
-Install Kismet and GPSD using the appropriate packages for your operating system. Back up existing configuration files before replacing them. Adjust radio interface names (the baseline uses `wlan1` and `wlan2`), the service account, group membership, and writable log prefix (`/home/user/wardrive`) for your system.
+Install Kismet and GPSD for your operating system. Back up existing configuration files and adjust radio interfaces (currently `wlan1` and `wlan2`), service account, group membership and writable log prefix (`/home/user/wardrive`).
 
-To launch Kismet manually in wardriving mode, with the system service stopped:
+To launch manually with the system service stopped:
 
 ```bash
 kismet --override wardrive
 ```
 
-After installing the service drop-in and confirming GPSD and capture permissions are configured:
+After installing the service drop-in and verifying GPSD and capture permissions:
 
 ```bash
 sudo systemctl daemon-reload
@@ -68,18 +79,14 @@ sudo systemctl enable --now kismet.service
 systemctl status kismet.service
 ```
 
-If Kismet was already running, restart it to apply the new configuration.
+Restart Kismet if it was already running.
 
-## Scope and privacy
+## Privacy and scope
 
-This repository covers the configuration baseline and selected hardware designs. Captured wireless data, GPS tracks, credentials, and private network information are not intended for publication. Use the platform for lawful passive wireless research and comply with applicable local laws.
-
-The configuration is based on the WarBronco build; compatibility with other hardware and Kismet versions has not been independently tested.
+Keep captured wireless data, GPS tracks, credentials and private network details out of the public repository. Use the platform for lawful passive wireless research. Compatibility with other hardware and Kismet versions has not been independently tested.
 
 ## References
 
-- [Kismet configuration files](https://www.kismetwireless.net/docs/readme/configuring/configfiles/)
+- [Kismet configuration](https://www.kismetwireless.net/docs/readme/configuring/configfiles/)
 - [Kismet wardriving mode](https://www.kismetwireless.net/docs/readme/configuring/wardrive/)
 - [WiGLE](https://wigle.net/)
-
-**Live fast. Always be wardriving.**
