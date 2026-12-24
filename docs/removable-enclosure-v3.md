@@ -18,7 +18,7 @@
 
 ## Proposed power configuration
 
-Normal operation uses the Bronco's switched 12V outlet. A UPS/power controller must detect vehicle power loss, switch seamlessly to backup power, signal the Pi to shut down, and disconnect backup output after shutdown. It must restore power automatically when ignition returns. Both the Pi and powered hub should remain powered until Kismet has stopped. No permanent vehicle wiring is planned.
+Normal operation may use the Bronco's switched 12V outlet or factory 400W inverter (120V AC outlet), subject to validation. A UPS/power controller must detect vehicle power loss, switch seamlessly to backup power, signal the Pi to shut down, and disconnect backup output after shutdown. It must restore power automatically when ignition returns. Both the Pi and powered hub should remain powered until Kismet has stopped. No permanent vehicle wiring is planned.
 
 
 
@@ -39,6 +39,32 @@ Normal operation uses the Bronco's switched 12V outlet. A UPS/power controller m
 - Removable for external charging.
 
 The battery outputs are candidates for backup power only. A compatible power controller and regulated vehicle supplies have not yet been selected; the battery alone does not establish seamless failover or ignition sensing.
+
+## Vendor correspondence — December 24, 2026
+
+### RoyPow C86J
+
+RoyPow confirmed simultaneous 5V/3A USB-C and regulated 12V/3A DC output, but no uninterrupted pass-through, automatic output activation on power loss, or external output control. The C86J is not suitable as a standalone automatic UPS and is no longer a selected battery candidate.
+
+### Geekworm X728 V2.5
+
+Geekworm confirmed automatic startup, seamless backup switching, GPIO6 power-loss detection, software-controlled graceful shutdown, output cutoff and restart after completed shutdown. The board requires regulated 5V/4A input and does not power the 12V USB hub directly. Geekworm advised against automotive use because of electrical and temperature risks associated with the board and conventional 18650 lithium-ion cells; LiFePO4 cells are not compatible.
+
+**Alternative under evaluation:** Bronco factory 400W inverter (120V AC outlet) → compatible Geekworm 5V/4A AC adapter → X728 → Raspberry Pi. The hub would require its own compatible 12V supply. No additional automotive DC-to-DC converter would be needed for the Pi if Geekworm approves the inverter/adapter combination. Pi-only backup would require separate validation of Kismet behavior when hub power is lost and USB backfeeding; it is not yet an approved change to the shutdown requirements.
+
+**Draft follow-up to Geekworm (not confirmed sent):**
+
+> Thank you for the detailed response!
+>
+> I wanted to clarify that my Ford Bronco has a factory-installed 400W inverter with a standard 120V AC outlet. My intention would be to plug the Geekworm AC power adapter directly into this outlet rather than connect the X728 to the vehicle's 12V electrical system.
+>
+> Would this configuration eliminate your concerns regarding automotive voltage fluctuations and the need for a separate DC-to-DC converter?
+>
+> I understand that battery chemistry, operating temperatures, and inverter compatibility remain separate considerations. Would you still advise against using the X728 in this configuration?
+>
+> Thanks again for your assistance!
+
+**Status:** Awaiting vendor clarification; the inverter does not establish automotive safety or battery suitability. Verify inverter waveform, adapter compatibility, ignition behavior, thermal limits and shutdown/restart behavior. Do not purchase or install the X728 for vehicle use without resolving the manufacturer's warning.
 
 ## Operating workflow
 
@@ -71,7 +97,7 @@ Keep exposed electronics protected against shorts and secure the platform; remov
 - [ ] Validate ignition sensing, automotive voltage protection, uninterrupted failover, shutdown signaling, output cutoff and automatic restart.
 - [ ] Test trusted Wi-Fi synchronization, interrupted uploads and persistent queue recovery.
 
-- [ ] Confirm simultaneous 5V/3A USB-C and regulated 12V/3A DC battery output.
+- [x] Confirm simultaneous 5V/3A USB-C and regulated 12V/3A DC output for C86J (vendor confirmed; automatic UPS requirements not met).
 - [ ] Confirm DC cable compatibility and connector polarity.
 - [ ] Confirm the hub's available power under simultaneous operation of four MediaTek radios.
 - [ ] Verify RF connector gender and polarity.
@@ -86,7 +112,7 @@ Keep exposed electronics protected against shorts and secure the platform; remov
 - The official Raspberry Pi USB hub was deprioritized due to its 15W external power budget.
 - The Anker power bank remains an alternative if a suitable powered hub is identified.
 - The standard, unregulated RoyPow battery is unsuitable for the proposed configuration.
-- The StarTech and RoyPow configuration remains provisional pending compatibility verification.
+- The StarTech hub remains proposed; the RoyPow C86J is no longer selected for automatic backup.
 
 ## Estimated additional costs
 
@@ -100,9 +126,9 @@ Keep exposed electronics protected against shorts and secure the platform; remov
 | Mounting straps | $8 |
 | Passive heatsink | $5 |
 | StarTech powered hub | $29 |
-| RoyPow battery | $111 |
+| RoyPow battery (historical estimate; not selected) | $111 |
 | DC power cable | $10 |
 | USB-C power cable | $5 |
-| **Estimated total** | **$264** |
+| **Historical estimated total** | **$264** |
 
 Estimates exclude existing electronics, antenna pods, vehicle mounting hardware, regulated vehicle supplies and the additional UPS/power controller. The $264 subtotal is not a complete revised power-system estimate. No additional hardware should be purchased until the power configuration is validated.
