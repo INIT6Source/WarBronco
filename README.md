@@ -35,11 +35,11 @@ The power controller, synchronization service and upload destination are not yet
 
 ## Portable Mini Wardriver
 
-A separate [battery-powered Segfault Mini ESP32 Wardriver prototype](./docs/mini-wardriver.md) supports extended wireless surveys independently of the primary Raspberry Pi platform. Its stacked enclosure and optional ignition-controlled power remain experimental.
+A separate [battery-powered Segfault Mini ESP32 Wardriver prototype](https://github.com/INIT6Source/Mini-Wardriver) supports extended wireless surveys independently of the primary Raspberry Pi platform. Its stacked enclosure and optional ignition-controlled power remain experimental.
 
 ## Hardware documentation
 
-- [Portable Mini Wardriver](./docs/mini-wardriver.md) — hardware, enclosure, initial testing and future improvements.
+- [Portable Mini Wardriver](https://github.com/INIT6Source/Mini-Wardriver) — standalone companion project; hardware, enclosure, testing and future improvements.
 - [AsiaRF evaluation plan](./docs/asiarf-evaluation.md) — candidate hardware, test methodology, deliverables and timeline.
 - [Removable enclosure V3](./docs/removable-enclosure-v3.md) — proposed components, power architecture, operating workflow and validation checklist.
 - [Antenna mounting notes](./docs/antenna-mount.md) — speaker-cavity placement, temporary cam buckle suspension and mounting constraints.
