@@ -50,6 +50,22 @@ The battery outputs are candidates for backup power only. A compatible power con
 
 This is a proposed workflow, not an implemented or tested automation. Upload destination and controller hardware remain to be finalized.
 
+## Temporary electronics test platform
+
+Before building the ABS enclosure, mount the Pi, powered hub and four MT7612U adapters on a nonconductive plastic board using standoffs, reusable ties and short USB 3.0 extensions. Keep the GPS connected directly to the Pi and connect all four adapters to the externally powered hub. Attach antennas before operating the radios; support coax independently.
+
+Start with the correct mains power supplies on a bench. For stationary vehicle testing, the existing 400W inverter may supply the Pi charger and hub power adapter, provided the actual combined load is within the Bronco outlet and inverter ratings. The inverter rating does not establish the outlet's available power. Manually shut down Linux before switching off vehicle power. This does not test automatic battery failover.
+
+- [ ] Verify all four radios enumerate and support simultaneous monitor-mode capture and channel hopping.
+- [ ] Verify GPS fixes and Kismet logging.
+- [ ] Run for at least 60 minutes; monitor USB resets, temperature and undervoltage.
+- [ ] Measure component footprint, cable clearance and actual power consumption.
+- [ ] Perform the [stationary antenna suspension test](./antenna-mount.md#temporary-strap-suspension--december-23-2026).
+
+Useful diagnostics: `lsusb`, `lsusb -t`, `iw dev`, `vcgencmd get_throttled`, `vcgencmd measure_temp`, and `sudo dmesg -w`. A throttling value of `0x0` is the desired baseline.
+
+Keep exposed electronics protected against shorts and secure the platform; remove unvalidated overhead antenna mock-ups before driving.
+
 ## Outstanding verification
 
 - [ ] Validate ignition sensing, automotive voltage protection, uninterrupted failover, shutdown signaling, output cutoff and automatic restart.
