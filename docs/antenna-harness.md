@@ -10,6 +10,8 @@
 
 The next step is a stationary fit and reception test using two endless cam buckle straps per pod, without sewing or installing the metal ring. See the [temporary strap suspension instructions](./antenna-mount.md#temporary-strap-suspension--december-23-2026). Place buckles alongside the roll cage to avoid consuming clearance beneath the pods. Measure the required strap lengths and clearances with the pods level before fabricating the X-harness. Ratchet handle clearance remains unverified; cam buckles are preferred for the mock-up.
 
+Trial crossed rather than parallel sling paths, short suspension distances, neoprene padding and a circumferential retention strap to reduce movement. See [temporary sling stability](./antenna-mount.md#temporary-sling-stability) for details. These measures are unvalidated and intended only for parked testing.
+
 The X-harness below remains a proposed permanent design, not a validated vehicle restraint.
 
 ## How the harness supports one pod
