@@ -28,6 +28,18 @@ Before sewing the permanent harness, test both pods while parked using four 1-in
 
 This is a stationary fit and reception prototype, not a roadworthy restraint. Remove it before driving unless a qualified vehicle upfitter has validated the attachment points and retention system against sliding, swinging and detachment.
 
+### Temporary sling stability
+
+Parallel hanging loops support vertical weight but provide limited restraint against lateral movement, rotation and longitudinal slipping. For the stationary prototype, trial crossed cam buckle strap paths around each pod to approximate the X-harness without sewing.
+
+- Minimize suspension distance while preserving antenna and vehicle clearance.
+- Use thin neoprene padding to increase friction.
+- Trial a circumferential retention strap linking the suspension straps around the housing, without obstructing connectors or deforming the radome.
+- Keep buckles above or alongside the pods and independently support coax.
+- Retain independent rated safety tethers at suitable attachment points.
+
+Crossing the straps may improve stability but does not establish secure retention. Check for slipping, rotation and swinging while parked; remove the mock-up before driving. The permanent stainless-steel-ring X-harness remains provisional pending qualified restraint validation.
+
 ## Bracket and hardware
 
 | Part | Proposed specification |
