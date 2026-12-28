@@ -40,6 +40,12 @@ Parallel hanging loops support vertical weight but provide limited restraint aga
 
 Crossing the straps may improve stability but does not establish secure retention. Check for slipping, rotation and swinging while parked; remove the mock-up before driving. The permanent stainless-steel-ring X-harness remains provisional pending qualified restraint validation.
 
+## BuiltRight Industries outreach — December 27, 2026
+
+I contacted [BuiltRight Industries](https://builtrightind.com/collections/2021-ford-bronco-accessories) about a possible non-exclusive equipment sponsorship for WarBronco. I’m exploring their MOLLE panels as mounting points for the AccelTex antenna pods and their phone mounts as a way to secure multiple phones in the Bronco.
+
+Awaiting a response. No sponsorship or hardware fit has been confirmed.
+
 ## Bracket and hardware
 
 | Part | Proposed specification |
