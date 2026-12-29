@@ -25,6 +25,7 @@ Over one weekend in December 2026, the project recorded **15,125 total discoveri
 | Location | u-blox VK-172 USB GPS receiver and GPSD |
 | Software | [Kismet](https://www.kismetwireless.net/) with WiGLE CSV logging |
 | Independent recorders | Google Pixel 4a 5G, Pixel 7a and Pixel 10 Pro XL |
+| Portable recorder | [Mini Wardriver](https://github.com/INIT6Source/Mini-Wardriver), a battery-powered ESP32 device that operates independently of the Raspberry Pi |
 
 ## V4 plans
 
