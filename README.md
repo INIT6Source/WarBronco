@@ -8,13 +8,12 @@ WarBronco is a mobile wireless research platform built into a Ford Bronco Wildtr
 
 ## Hardware
 
-| Component | Current baseline | Planned V3 |
-| --- | --- | --- |
-| Computer | Raspberry Pi 4B, Debian Trixie (64-bit) | Same |
-| Wi-Fi radios | Two MediaTek MT7612U adapters | Four MT7612U adapters |
-| GPS | u-blox VK-172 USB receiver | Same |
-| Power | Vehicle power | Ignition-controlled power with battery backup |
-| Enclosure | Existing setup | Removable ABS enclosure, passive cooling, eight RP-SMA connections |
+| Component | Current baseline |
+| --- | --- |
+| Computer | Raspberry Pi 4B, Debian Trixie (64-bit) |
+| Wi-Fi radios | Two MediaTek MT7612U adapters |
+| GPS | u-blox VK-172 USB receiver |
+| Power | Vehicle power |
 
 Thank you to the WarBronco community for donating both [antenna pods](./docs/antenna-mount.md). AccelTex Solutions manufactured the antennas. The company did not provide or sponsor the donation.
 
