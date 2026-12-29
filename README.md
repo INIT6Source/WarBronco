@@ -34,7 +34,7 @@ Partnership opportunities include illustrated installation guides, comparative f
 
 ## Exploratory hardware upgrades
 
-A proposed [AsiaRF hardware evaluation](./docs/asiarf-evaluation.md) will assess newer MediaTek radios as a potential upgrade from MT7612U, including 6 GHz where supported. The Bronco's 400 W inverter and grounded 120 V AC outlet also allow consideration of mini PCs with expanded hardware interfaces. Neither the radio upgrade nor a host replacement is finalized; the existing V3 baseline remains unchanged.
+A proposed [AsiaRF hardware evaluation](./docs/asiarf-evaluation.md) will assess newer MediaTek radios as a potential upgrade from MT7612U, including 6 GHz where supported. The Bronco's 400 W inverter and grounded 120 V AC outlet also allow consideration of mini PCs with expanded hardware interfaces. Neither the radio upgrade nor a host replacement is finalized.
 
 ## Planned automated operation
 
@@ -57,21 +57,18 @@ A separate [battery-powered Segfault Mini ESP32 Wardriver prototype](https://git
 
 - [Portable Mini Wardriver](https://github.com/INIT6Source/Mini-Wardriver) — standalone companion project; hardware, enclosure, testing and future improvements.
 - [AsiaRF evaluation plan](./docs/asiarf-evaluation.md) — candidate hardware, test methodology, deliverables and timeline.
-- [Removable enclosure V3](./docs/removable-enclosure-v3.md) — proposed components, power architecture, operating workflow and validation checklist.
+
+### Earlier mounting concepts
+
 - [Antenna mounting notes](./docs/antenna-mount.md) — speaker-cavity placement, temporary cam buckle suspension and mounting constraints.
 - [Nylon X-harness design](./docs/antenna-harness.md) — proposed level suspension beneath the rear roll cage.
 - [Printable harness diagram](./docs/WarBronco-X-Harness-Nylon-Webbing.pdf).
 
-The V3 hardware and harness remain provisional. Validate fit, retention, power compatibility and thermal performance before purchasing or installing additional components.
+## Next steps — V4 validation
 
-## Next steps — prototype validation
-
-1. Assemble the [temporary electronics test platform](./docs/removable-enclosure-v3.md#temporary-electronics-test-platform) and validate four-radio operation, GPS, power and cooling.
-2. Test [temporary cam buckle suspension](./docs/antenna-mount.md#temporary-strap-suspension--december-23-2026) while parked, without sewing the permanent harness.
-3. Measure clearances and strap lengths with both pods level before fabricating the X-harness.
-4. Validate the ignition-controlled backup power system before final enclosure assembly.
-
-The temporary setups are not validated roadworthy installations. Ratchet clearance, harness retention and automatic power failover remain unverified.
+1. Check rear MOLLE panel fit, antenna clearance, cable routing and cargo access.
+2. Verify that the dashboard mounts hold all three phones securely without obstructing visibility.
+3. Test equipment retention, power, cooling and automatic battery failover before road use.
 
 ## Kismet configuration
 
