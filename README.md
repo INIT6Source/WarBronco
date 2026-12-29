@@ -18,6 +18,20 @@ WarBronco is a mobile wireless research platform built into a Ford Bronco Wildtr
 
 Thank you to the WarBronco community for donating both [antenna pods](./docs/antenna-mount.md). AccelTex Solutions manufactured the antennas. The company did not provide or sponsor the donation.
 
+## V4 mounting plans and partnerships
+
+WarBronco V4 will use MOLLE panels in the rear cargo area of the two-door Bronco to secure the Raspberry Pi, two AccelTex antenna pods, wireless adapters, powered USB hub, GPS receiver and cabling. The goal is to keep equipment accessible, protect cables and preserve usable cargo space.
+
+Dedicated dashboard mounts will hold the Pixel 4a 5G, Pixel 7a and Pixel 10 Pro XL in consistent positions across field tests while keeping the driver's view clear.
+
+[Allow Some Deny All](https://allowsomedenyall.com) is **actively seeking hardware partners** for V4.
+
+- **Computing equipment** — Raspberry Pi systems, mini PCs, storage and power management.
+- **Networking equipment** — wireless adapters, antennas and powered USB hubs.
+- **Vehicle mounting hardware** — rear cargo MOLLE panels, dashboard mounts and phone holders.
+
+Partnership opportunities include illustrated installation guides, comparative field tests and demonstrations at automotive events and cybersecurity conferences.
+
 ## Exploratory hardware upgrades
 
 A proposed [AsiaRF hardware evaluation](./docs/asiarf-evaluation.md) will assess newer MediaTek radios as a potential upgrade from MT7612U, including 6 GHz where supported. The Bronco's 400 W inverter and grounded 120 V AC outlet also allow consideration of mini PCs with expanded hardware interfaces. Neither the radio upgrade nor a host replacement is finalized; the existing V3 baseline remains unchanged.
