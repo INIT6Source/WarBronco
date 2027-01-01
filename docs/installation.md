@@ -17,4 +17,4 @@ Consult the [Kismet configuration reference](https://www.kismetwireless.net/docs
 
 ## After installation
 
-With the vehicle parked, check cable strain, controls, ventilation and access to the rear hatch. Record startup behavior and confirm that a normal shutdown preserves local files. Track remaining checks in the [roadmap](../ROADMAP.md).
+With the vehicle parked, check cable strain, controls, ventilation and access to the rear hatch. Record startup behavior and confirm that a manual SSH shutdown from a laptop before vehicle power is removed preserves local files. Unplug the system when not in use. Track remaining checks in the [roadmap](../ROADMAP.md).
