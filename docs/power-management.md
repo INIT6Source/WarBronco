@@ -1,24 +1,23 @@
 # Power management
 
-**Status — proposed and unvalidated.** The Bronco has a switched 12 V outlet and a factory 400 W inverter with a 120 V AC outlet. The inverter also makes an AC-powered mini PC a candidate for comparison.
+The Bronco has a switched 12 V outlet and a factory 400 W inverter with a 120 V AC outlet. V4 will use the inverter to power the Raspberry Pi and powered USB hub. The inverter also makes an AC-powered mini PC a candidate for comparison.
 
 ## Loads and constraints
 
-The StarTech 5G4AIBS-USB-HUB-NA has a 12 V, 3 A input and a 30 W downstream power budget. A Pi-only backup supply leaves the hub unprotected. The design goal is to keep both available until logging stops.
+The StarTech 5G4AIBS-USB-HUB-NA has a 12 V, 3 A input and a 30 W downstream power budget. Use appropriate power supplies for the Pi and hub.
 
-## December 2026 findings
+## Startup and shutdown
 
-| Candidate | Finding | Decision |
-| --- | --- | --- |
-| RoyPow C86J | Simultaneous 5 V and 12 V outputs, but no uninterrupted pass-through, automatic activation or external output control. | Ruled out as a standalone automatic UPS. |
-| Geekworm X728 V2.5 | Requires a regulated 5 V, 4 A input and cannot directly supply the 12 V hub. The manufacturer advised against automotive use because of electrical and temperature risks. | Excluded from the vehicle design. |
+The Raspberry Pi boots when power is supplied. At the end of a wardriving run, while parked and before turning off vehicle power, connect to the Pi from a laptop over SSH and execute:
 
-## Acceptance criteria for a future system
+```sh
+sudo shutdown -h now
+```
 
-1. Vehicle power starts the computer and peripherals without manual intervention.
-2. Loss of vehicle power triggers backup operation and a shutdown signal without resetting the host or hub.
-3. Logging stops, pending data stays local and the operating system shuts down cleanly. Network access is optional.
-4. Backup output turns off after shutdown. Returning vehicle power starts a new session.
-5. Document full-load behavior, shutdown time, restart behavior and any failures, including power returning during shutdown.
+Wait for the operating system to finish shutting down before removing power. Unplug the system when not in use. No battery backup, automatic battery cutover or UPS-based shutdown is planned for the Pi and hub. Unexpected power loss may interrupt logging or corrupt local files.
 
-No controller or battery has been selected. Record observed results separately from manufacturer specifications.
+## Validation
+
+Confirm startup, SSH access, clean shutdown, preservation of local logs and full-load power stability during V4 testing. These checks remain unvalidated.
+
+Earlier backup power research is retained in Git history.
