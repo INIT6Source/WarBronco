@@ -23,6 +23,7 @@ Over one weekend in December 2026, the project recorded **15,125 total discoveri
 | Computer | Raspberry Pi 4B running 64-bit Debian Trixie |
 | Wireless | Two MediaTek MT7612U USB adapters in the documented Pi baseline |
 | Location | u-blox VK-172 USB GPS receiver and GPSD |
+| Power | Bronco's built-in 400W inverter; manual SSH shutdown before power removal |
 | Software | [Kismet](https://www.kismetwireless.net/) with WiGLE CSV logging |
 | Independent recorders | Google Pixel 4a 5G, Pixel 7a and Pixel 10 Pro XL |
 | Portable recorder | [Mini Wardriver](https://github.com/INIT6Source/Mini-Wardriver), a battery-powered ESP32 device that operates independently of the Raspberry Pi |
@@ -33,11 +34,15 @@ The next build will mount one AccelTex antenna pod on each side of the rear carg
 
 The first checks will cover equipment retention, rear speaker and hatch clearance, driver visibility and usable cargo space. See the [V4 roadmap](ROADMAP.md) for milestones and longer-term goals.
 
+## Power management
+
+The Raspberry Pi and powered USB hub will use the Bronco's built-in 400W inverter. The Raspberry Pi boots when power is supplied. During wardriving runs, a laptop will be used to connect to the Raspberry Pi over SSH and execute `sudo shutdown -h now` before turning off the vehicle. Power will be removed only after shutdown completes, and the system will be unplugged when not in use. No UPS, battery backup or automatic battery cutover is planned for V4. The independent Mini Wardriver retains its own battery-powered design.
+
 ## Hardware partnerships
 
 **Allow Some Deny All is seeking partners for V4** in three areas.
 
-- **Computing** — Raspberry Pi systems, mini PCs, storage and power management.
+- **Computing** — Raspberry Pi systems, mini PCs and storage.
 - **Networking** — wireless adapters, antennas and powered USB hubs.
 - **Vehicle mounting** — two-door Bronco cargo MOLLE panels, dashboard mounts and phone holders.
 
