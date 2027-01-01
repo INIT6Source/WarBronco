@@ -1,5 +1,9 @@
 # Project history
 
+## January 1, 2027
+
+Removed the proposed battery backup and automatic cutover from V4. The Pi will be shut down manually over SSH from a laptop before vehicle power is removed during runs, and the system will be unplugged when not in use.
+
 ## December 29, 2026
 
 Selected rear cargo MOLLE panels and dashboard phone mounts as the V4 design direction. Opened the search for computing, networking and mounting partners. Retired the enclosure, pillar bracket and suspended harness proposals. Earlier designs remain in Git history.
