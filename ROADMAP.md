@@ -13,6 +13,6 @@ V4 is in planning. The [current setup](README.md#current-build) remains the refe
 ## Further research
 
 - Compare the Pi 4B with a Pi 5 or mini PC using the same peripherals.
-- Evaluate automatic startup and shutdown separately from the mounting work. See [power requirements](docs/power-management.md).
+- Validate automatic startup and manual SSH shutdown before vehicle power is removed. See [power requirements](docs/power-management.md).
 - Assess newer radios and potential 6 GHz support with appropriate hardware.
 - Share the build at automotive and cybersecurity events and extend field research to all 50 states, including Alaska and Hawaii.
